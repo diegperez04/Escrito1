@@ -1,0 +1,22 @@
+.card {
+  width: 500px;
+  height: 300px;
+}
+
+.tarjetados {
+  padding-top: 40px;
+  margin-bottom: 50px;
+  background-color: aquamarine;
+  border: solid black 5px;
+}
+
+.boton {
+  background-color: blueviolet;
+  color: white;
+  border: solid black 2px;
+  border-radius: 5px;
+}
+
+.titulo {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
